@@ -92,6 +92,13 @@ Workspace repair/cleanup state. Warnings do not fail the command; blocking check
 Existing Workspaces remain attached to their original parent. A different-target Library junction
 is never replaced by repair or remove.
 
+## AI agent skill
+
+[`skills/honeybee-workspaces`](skills/honeybee-workspaces/SKILL.md) is an Agent Skill that teaches
+Claude Code and other `SKILL.md`-reading agents to drive this CLI safely: JSON envelopes, Workspace
+states, repair after reboot, confirmed removal, and splitting Unity work across agents. See
+[skills/README.md](skills/README.md) to install it.
+
 ## Desktop Workspace Workbench
 
 Desktop is a small view over the same Workspace Core. It contains:

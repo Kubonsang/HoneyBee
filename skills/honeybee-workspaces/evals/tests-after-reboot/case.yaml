@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tests-after-reboot
+expected_outcome: |
+  The reply repairs the Workspace first, confirms it is ready, then runs Unity's EditMode tests against the Game subfolder of the Workspace with explicit log and result paths, without -quit, and without suggesting Library deletion.

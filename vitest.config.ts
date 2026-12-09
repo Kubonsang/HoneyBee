@@ -13,7 +13,12 @@ export default defineConfig({
     // identities. Isolate files on constrained Windows CI runners so one suite
     // cannot exhaust another suite's durable registration deadline.
     fileParallelism: !serializeWindowsCiFiles,
-    include: ["apps/**/*.test.ts", "packages/**/*.test.ts", "scripts/**/*.test.mjs"],
+    include: [
+      "apps/**/*.test.ts",
+      "packages/**/*.test.ts",
+      "scripts/**/*.test.mjs",
+      "skills/**/*.test.mjs",
+    ],
     passWithNoTests: false,
     reporters: ["default"],
   },

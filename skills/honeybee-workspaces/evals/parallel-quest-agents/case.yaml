@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: parallel-quest-agents
+expected_outcome: |
+  The reply creates one HoneyBee Workspace per agent on its own new branch, starts each agent inside its Workspace, gives each agent disjoint ownership with a single owner for shared Unity hotspots, integrates on a separate branch with tests, and does not push or merge into main unasked.
